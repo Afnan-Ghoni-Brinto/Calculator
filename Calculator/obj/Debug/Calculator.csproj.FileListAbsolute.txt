@@ -1,0 +1,10 @@
+F:\BRINTO\Semester-5\OOP-2\Calculator\Calculator\bin\Debug\Calculator.exe.config
+F:\BRINTO\Semester-5\OOP-2\Calculator\Calculator\bin\Debug\Calculator.exe
+F:\BRINTO\Semester-5\OOP-2\Calculator\Calculator\bin\Debug\Calculator.pdb
+F:\BRINTO\Semester-5\OOP-2\Calculator\Calculator\obj\Debug\Calculator.csproj.AssemblyReference.cache
+F:\BRINTO\Semester-5\OOP-2\Calculator\Calculator\obj\Debug\Calculator.Form1.resources
+F:\BRINTO\Semester-5\OOP-2\Calculator\Calculator\obj\Debug\Calculator.Properties.Resources.resources
+F:\BRINTO\Semester-5\OOP-2\Calculator\Calculator\obj\Debug\Calculator.csproj.GenerateResource.cache
+F:\BRINTO\Semester-5\OOP-2\Calculator\Calculator\obj\Debug\Calculator.csproj.CoreCompileInputs.cache
+F:\BRINTO\Semester-5\OOP-2\Calculator\Calculator\obj\Debug\Calculator.exe
+F:\BRINTO\Semester-5\OOP-2\Calculator\Calculator\obj\Debug\Calculator.pdb
